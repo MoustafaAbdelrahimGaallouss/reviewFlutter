@@ -61,9 +61,10 @@ flutter:
     - family: PlaywriteFRTrad
       fonts:
         - asset: assets/font/PlaywriteFRTrad-VariableFont_wght.ttf
-    - family: Pacifico
+    - family: PlaywriteFRTrad
       fonts:
-        - asset: fonts/Pacifico-Regular.ttf
+        - asset: assets/font/PlaywriteFRTrad-VariableFont_wght.ttf
+
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
 
