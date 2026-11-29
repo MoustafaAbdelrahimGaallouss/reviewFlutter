@@ -2,7 +2,8 @@ import 'package:material_ui/material_ui.dart';
 import 'package:projecrt1/widgets/home_screen_body.dart';
 
 class HomePage extends StatelessWidget {
-  HomePage({super.key});
+  @override
+  const HomePage({super.key});
 
   Widget build(BuildContext context) {
     return Scaffold(
@@ -17,7 +18,9 @@ class HomePage extends StatelessWidget {
         ),
         centerTitle: true,
         backgroundColor: Color(0xff0D5823),
+        elevation: 8,
       ),
+      // الـCubit مشترك من مستوى التطبيق، لذلك لا نحتاج Provider هنا.
       body: HomePageBody(),
     );
   }

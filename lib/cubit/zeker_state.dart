@@ -1,6 +1,8 @@
 part of 'zeker_cubit.dart';
 
-@immutable
-sealed class ZekerState {}
+final class ZekerState {
+  const ZekerState({required this.zekerCounter});
 
-final class ZekerInitial extends ZekerState {}
+  // القيمة الحالية التي تعرضها واجهة العداد.
+  final int zekerCounter;
+}

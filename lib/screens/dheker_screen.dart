@@ -1,5 +1,7 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:projecrt1/Models/dheker_model.dart';
+import 'package:projecrt1/cubit/zeker_cubit.dart';
 import 'package:projecrt1/widgets/zeker_screen_body.dart';
 
 class DhekerScreen extends StatelessWidget {
@@ -11,7 +13,6 @@ class DhekerScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-       
         title: Text(
           ' عداد الذكر',
           style: TextStyle(
@@ -22,7 +23,10 @@ class DhekerScreen extends StatelessWidget {
         ),
         actions: [
           IconButton(
-            onPressed: () {},
+            onPressed: () {
+              // زر الإعادة يرجّع العداد إلى الصفر.
+              BlocProvider.of<ZekerCubit>(context).resetZeker();
+            },
             icon: Icon(Icons.replay_sharp, color: Colors.white),
           ),
         ],

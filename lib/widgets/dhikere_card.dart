@@ -11,7 +11,7 @@ class DhekerCard extends StatelessWidget {
       child: Container(
         padding: EdgeInsets.symmetric(horizontal: 16),
         height: 100,
-        width: double.infinity,
+        
         child: Center(
           child: Text(
             zeker.text,

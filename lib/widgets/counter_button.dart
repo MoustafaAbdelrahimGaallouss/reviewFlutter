@@ -1,4 +1,6 @@
+import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
+import 'package:projecrt1/cubit/zeker_cubit.dart';
 
 class CounterButton extends StatelessWidget {
   const new({super.key});
@@ -20,16 +22,21 @@ class CounterButton extends StatelessWidget {
           ),
         ],
       ),
-      child: Center(
-        child: Text(
-          '0',
-          style: TextStyle(
-            fontSize: 40,
-            fontWeight: FontWeight.w900,
-            fontFamily: 'PlaywriteFRTrad',
-            color: Color(0xff0D5823),
-          ),
-        ),
+      child: BlocBuilder<ZekerCubit, ZekerState>(
+        // إعادة بناء الرقم كلما تغيرت حالة العداد.
+        builder: (context, state) {
+          return Center(
+            child: Text(
+              '${state.zekerCounter}',
+              style: TextStyle(
+                fontSize: 40,
+                fontWeight: FontWeight.w900,
+                fontFamily: 'PlaywriteFRTrad',
+                color: Color(0xff0D5823),
+              ),
+            ),
+          );
+        },
       ),
     );
   }
