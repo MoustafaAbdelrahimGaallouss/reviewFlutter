@@ -1,9 +1,9 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:ZekerApp/Models/dheker_model.dart';
-import 'package:ZekerApp/cubit/zeker_cubit.dart';
-import 'package:ZekerApp/widgets/counter_button.dart';
-import 'package:ZekerApp/widgets/zeker_screen_card.dart';
+import 'package:zeker/Models/dheker_model.dart';
+import 'package:zeker/cubit/zeker_cubit.dart';
+import 'package:zeker/widgets/counter_button.dart';
+import 'package:zeker/widgets/zeker_screen_card.dart';
 
 class ZekerPageBody extends StatelessWidget {
   const new({super.key, required this.zeker});

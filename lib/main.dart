@@ -1,7 +1,7 @@
-import 'package:ZekerApp/cubit/zeker_cubit.dart';
+import 'package:zeker/cubit/zeker_cubit.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:ZekerApp/screens/home_screen.dart';
+import 'package:zeker/screens/home_screen.dart';
 
 void main() {
   runApp(const MyApp());

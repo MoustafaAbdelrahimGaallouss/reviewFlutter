@@ -1,7 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:ZekerApp/Models/dheker_model.dart';
-import 'package:ZekerApp/cubit/zeker_cubit.dart';
+import 'package:zeker/Models/dheker_model.dart';
+import 'package:zeker/cubit/zeker_cubit.dart';
 
 class ZekerScreen extends StatelessWidget {
   const new({super.key, required this.zeker});

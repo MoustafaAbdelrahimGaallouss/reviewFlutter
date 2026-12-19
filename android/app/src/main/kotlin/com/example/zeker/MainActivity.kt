@@ -1,4 +1,4 @@
-package com.example.projecrt1
+package com.example.zeker
 
 import io.flutter.embedding.android.FlutterActivity
 

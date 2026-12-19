@@ -1,6 +1,6 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:ZekerApp/cubit/zeker_cubit.dart';
+import 'package:zeker/cubit/zeker_cubit.dart';
 
 class CounterButton extends StatelessWidget {
   const new({super.key});

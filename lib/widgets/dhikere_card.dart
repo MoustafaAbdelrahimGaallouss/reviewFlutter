@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:ZekerApp/Models/dheker_model.dart';
+import 'package:zeker/Models/dheker_model.dart';
 
 class DhekerCard extends StatelessWidget {
   DhekerCard({super.key, required this.zeker});

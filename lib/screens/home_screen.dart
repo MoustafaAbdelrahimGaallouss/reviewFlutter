@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:ZekerApp/widgets/home_screen_body.dart';
+import 'package:zeker/widgets/home_screen_body.dart';
 
 class HomePage extends StatelessWidget {
   @override
