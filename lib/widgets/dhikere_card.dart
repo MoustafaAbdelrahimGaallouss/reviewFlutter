@@ -1,5 +1,5 @@
 import 'package:material_ui/material_ui.dart';
-import 'package:projecrt1/Models/dheker_model.dart';
+import 'package:ZekerApp/Models/dheker_model.dart';
 
 class DhekerCard extends StatelessWidget {
   DhekerCard({super.key, required this.zeker});
@@ -11,6 +11,17 @@ class DhekerCard extends StatelessWidget {
       child: Container(
         padding: EdgeInsets.symmetric(horizontal: 16),
         height: 100,
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(16),
+          boxShadow: [
+            BoxShadow(
+              color: Colors.black.withOpacity(0.4),
+              blurRadius: 8,
+              offset: Offset(0, 4),
+            ),
+          ],
+        ),
         
         child: Center(
           child: Text(
@@ -24,17 +35,6 @@ class DhekerCard extends StatelessWidget {
               color: Color(0xff0D5823),
             ),
           ),
-        ),
-        decoration: BoxDecoration(
-          color: Colors.white,
-          borderRadius: BorderRadius.circular(16),
-          boxShadow: [
-            BoxShadow(
-              color: Colors.black.withOpacity(0.4),
-              blurRadius: 8,
-              offset: Offset(0, 4),
-            ),
-          ],
         ),
       ),
     );

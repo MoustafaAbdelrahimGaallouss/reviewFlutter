@@ -1,10 +1,10 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:projecrt1/Models/dheker_model.dart';
-import 'package:projecrt1/cubit/zeker_cubit.dart';
-import 'package:projecrt1/helper.dart';
-import 'package:projecrt1/screens/dheker_screen.dart';
-import 'package:projecrt1/widgets/dhikere_card.dart';
+import 'package:ZekerApp/Models/dheker_model.dart';
+import 'package:ZekerApp/cubit/zeker_cubit.dart';
+import 'package:ZekerApp/helper.dart';
+import 'package:ZekerApp/screens/dheker_screen.dart';
+import 'package:ZekerApp/widgets/dhikere_card.dart';
 
 class HomePageBody extends StatelessWidget {
   const HomePageBody({super.key});

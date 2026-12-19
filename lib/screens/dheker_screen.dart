@@ -1,8 +1,8 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:projecrt1/Models/dheker_model.dart';
-import 'package:projecrt1/cubit/zeker_cubit.dart';
-import 'package:projecrt1/widgets/zeker_screen_body.dart';
+import 'package:ZekerApp/Models/dheker_model.dart';
+import 'package:ZekerApp/cubit/zeker_cubit.dart';
+import 'package:ZekerApp/widgets/zeker_screen_body.dart';
 
 class DhekerScreen extends StatelessWidget {
   new({super.key, required this.zeker});

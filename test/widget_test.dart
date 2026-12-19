@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:material_ui/material_ui.dart';
-import 'package:projecrt1/main.dart';
+import 'package:ZekerApp/main.dart';
 
 void main() {
   testWidgets('the zeker counter increments and resets from the screen', (
